@@ -2,7 +2,7 @@
 
 CountryScope is a website for exploring countries. The user searches for a country and sees its flag, capital, currency, population, region, languages and area. Each country card also has a button that shows the live weather in its capital city.
 
-**Live site:** [countryscopealif.netlify.app](https://countryscopealif.netlify.app/)
+**Live site:** [countryscope-five.vercel.app](https://countryscope-five.vercel.app/)
 
 ## Features
 
